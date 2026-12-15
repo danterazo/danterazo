@@ -9,7 +9,19 @@ deploy:
 	@bash scripts/deploy.sh
 
 deps:
+	@if ! git diff --quiet HEAD -- package.json package-lock.json; then \
+		printf 'Commit or discard existing dependency changes before running make deps.\n' >&2; \
+		exit 1; \
+	fi
+	git -c merge.autostash=false pull --ff-only
+	npm update --include=dev
 	npm ci --include=dev
+	@if ! git diff --quiet HEAD -- package.json package-lock.json; then \
+		git commit --only -m "Update dependencies" -- package.json package-lock.json; \
+	else \
+		printf 'No dependency changes to commit.\n'; \
+	fi
+	git push
 
 format:
 	node scripts/format-readme.mjs
