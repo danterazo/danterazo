@@ -30,7 +30,7 @@ jobs:
         run: node scripts/recent-activity.mjs
 
       - name: Generate light rolling activity
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
         with:
           card: stats
           options: username=danterazo&theme=default&title_color=187466&icon_color=187466&hide_rank=true&show_icons=true&include_all_commits=false&hide=stars,prs,issues&number_format=long&disable_animations=true&card_width=495&custom_title=GitHub%20Activity%20%28Last%2012%20Months%29
@@ -40,7 +40,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate dark rolling activity
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
         with:
           card: stats
           options: username=danterazo&theme=github_dark&title_color=70d9bd&icon_color=70d9bd&hide_rank=true&show_icons=true&include_all_commits=false&hide=stars,prs,issues&number_format=long&disable_animations=true&card_width=495&custom_title=GitHub%20Activity%20%28Last%2012%20Months%29
@@ -50,7 +50,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate light overview
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
         with:
           card: stats
           options: username=danterazo&theme=default&title_color=187466&icon_color=187466&hide_rank=true&show_icons=true&include_all_commits=true&hide=contribs&show=contributions&number_format=long&disable_animations=true&card_width=495&custom_title=GitHub%20Overview%20%28All%20Time%29
@@ -60,7 +60,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate dark overview
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
         with:
           card: stats
           options: username=danterazo&theme=github_dark&title_color=70d9bd&icon_color=70d9bd&hide_rank=true&show_icons=true&include_all_commits=true&hide=contribs&show=contributions&number_format=long&disable_animations=true&card_width=495&custom_title=GitHub%20Overview%20%28All%20Time%29
@@ -70,7 +70,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate light language breakdown
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
         with:
           card: top-langs
           options: username=danterazo&theme=default&title_color=187466&layout=compact&langs_count=8&card_width=495&disable_animations=true&custom_title=Languages%20Across%20Public%20Repos
@@ -80,7 +80,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate dark language breakdown
-        uses: stats-organization/github-readme-stats-action@2c498845f71017821efaad14293ebc736156ef21
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
         with:
           card: top-langs
           options: username=danterazo&theme=github_dark&title_color=70d9bd&layout=compact&langs_count=8&card_width=495&disable_animations=true&custom_title=Languages%20Across%20Public%20Repos
@@ -90,14 +90,14 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate light contribution streak
-        uses: DenverCoder1/github-readme-streak-stats@d855de1a23fe45bdda5ffbc28a6d4b80b0f107e1
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd
         with:
           options: user=danterazo&theme=default&ring=187466&fire=187466&currStreakLabel=187466&disable_animations=true&card_width=495
           path: profile/streak-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate dark contribution streak
-        uses: DenverCoder1/github-readme-streak-stats@d855de1a23fe45bdda5ffbc28a6d4b80b0f107e1
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd
         with:
           options: user=danterazo&theme=github-dark&ring=70d9bd&fire=70d9bd&currStreakLabel=70d9bd&disable_animations=true&card_width=495
           path: profile/streak-dark.svg
